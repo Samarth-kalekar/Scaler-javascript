@@ -1,12 +1,12 @@
-// //hoisting is the difference of normal function and function expresstion
+//hoisting is the difference of normal function and function expresstion
 
-// console.log("-------------------------------the normal function--------------------");
+console.log("--------------------the normal function--------------------");
 
 
-// great()// here in the normal function we can call function before define
-// function great(){
-//     console.log("it's great");
-//  }
+great()// here in the normal function we can call function before define
+function great(){
+    console.log("it's great");
+ }
 
 console.log("-------------------------------the function expression--------------------------");
 
