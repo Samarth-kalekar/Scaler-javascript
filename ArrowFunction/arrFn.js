@@ -39,6 +39,18 @@ code2(8)
 code3(8,6)
 console.log("*********************************************************************************")
 
+// also we will write in short if the function is in single line 
+
+let app1 = () => console.log(6)
+
+let app2 = a => console.log(a+5);
+
+let app3 = (a , b) => console.log(a + b);
+
+
+app1()
+app2(45)
+app3(74,85)
 
 
 
